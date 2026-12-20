@@ -35,7 +35,7 @@ The rules are in `src/lib/leads.ts`. Officers, PSCs and filing history are fetch
 
 ### Scheduling
 
-`.github/workflows/collect.yml` runs `npm run collect` every 3 hours on GitHub Actions, with 15 minutes per collector (the workflow file says why), then `npm run websites` for 5 minutes. Add `DATABASE_URL`, `COMPANIES_HOUSE_API_KEY` and `COMPANIES_HOUSE_STREAM_KEY` as repository secrets, and `BRAVE_SEARCH_API_KEY` to search for websites. Scheduled workflows only run from the default branch. Each source page also has a "Run now" button for a short manual run.
+GitHub Actions no longer runs lead collection on a schedule or by manual dispatch. The former workflow is archived in `.github/disabled-workflows/collect.yml`. Each source page still has a "Run now" button for a short manual run.
 
 ### Adding a collector
 
